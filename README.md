@@ -10,6 +10,8 @@ Collection of tools for Beasts and Bumpkins
 - Optional local MCP server for inspecting and editing maps with an LLM.
 - Linux and Windows builds; original game files are read from your own game folder.
 
+![BBMissionEditor](screenshots/bbmissioneditor.png)
+
 # BBScriptEditor
 
 - Visual graph editor for mission and savegame scripts.
