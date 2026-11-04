@@ -1,0 +1,304 @@
+{
+  "coordinate_system": "192x192 world tiles; x/y are not screen pixels. Keep 4 tiles clear at boundaries. Use N+.5 tile centers for most objects, integer corners for wheat/chicken/construction piles. Humans/creatures may also use integer intersections. Prefer clear flat ground. Terrain painting must precede buildings.",
+  "operations": [
+    {
+      "op": "terrain",
+      "required": [
+        "area",
+        "material"
+      ],
+      "example": {
+        "op": "terrain",
+        "material": "Water",
+        "area": {
+          "polygon": [
+            [
+              90,
+              30
+            ],
+            [
+              100,
+              40
+            ],
+            [
+              110,
+              110
+            ],
+            [
+              100,
+              150
+            ],
+            [
+              92,
+              100
+            ]
+          ]
+        }
+      },
+      "note": "Native terrain blending; only 8 catalog materials supported. Areas: rect [x,y,w,h], circle [x,y,radius], polygon [[x,y],...], tiles [[x,y],...], path [[x,y],...] (connected orthogonal cells). Exactly one shape per area."
+    },
+    {
+      "op": "height",
+      "required": [
+        "area"
+      ],
+      "optional": {
+        "raise": true,
+        "steps": 1
+      },
+      "note": "Native height stamps with neighbor smoothing, not absolute per-cell assignments. Up to 256 stamp centers, 1..8 steps."
+    },
+    {
+      "op": "road",
+      "required": [
+        "area"
+      ],
+      "optional": {
+        "present": true
+      },
+      "example": {
+        "op": "road",
+        "area": {
+          "path": [
+            [
+              50,
+              60
+            ],
+            [
+              70,
+              60
+            ],
+            [
+              75,
+              75
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "op": "create",
+      "required": [
+        "class",
+        "x",
+        "y"
+      ],
+      "optional": [
+        "player",
+        "subtype",
+        "state",
+        "activity",
+        "id"
+      ],
+      "example": {
+        "op": "create",
+        "class": "villager",
+        "subtype": "female peasant",
+        "x": 62.5,
+        "y": 62.5,
+        "player": 0,
+        "id": "farmer"
+      },
+      "note": "Class accepts canonical catalog name or numeric ID (103 for villager). Units: consult units catalog. Default owner: 4 for creatures, mushrooms and hive/tomb generators; 0 otherwise. Native helpers/companions spawn automatically; hive uses wasp preset. Most subtype fields must be omitted for non-units. All returned slots are native object slots."
+    },
+    {
+      "op": "village",
+      "required": [
+        "x",
+        "y"
+      ],
+      "optional": [
+        "player",
+        "id",
+        "name"
+      ],
+      "note": "Creates the original game's starting village with native companion residents/buildings and flagpost. Needs a large clear area. The returned slot is the village flagpost, not a lone campfire."
+    },
+    {
+      "op": "scatter",
+      "required": [
+        "class",
+        "area",
+        "count"
+      ],
+      "optional": {
+        "spacing": 2,
+        "min_count": "same as count",
+        "player": "class default",
+        "subtype": "class default",
+        "state": 0
+      },
+      "note": "Deterministic candidates, avoids roads/occupied land/nearby objects. Up to 500 per operation, 2048 creations per batch. All requested objects must fit unless min_count is explicitly lowered. Reports slots and blocked count. Supports activity too."
+    },
+    {
+      "op": "move",
+      "required": [
+        "slot",
+        "x",
+        "y"
+      ],
+      "note": "slot may be a numeric live slot or an id created earlier in THIS batch. Uses the editor's compound relocation and route updates."
+    },
+    {
+      "op": "delete",
+      "required": [
+        "slot"
+      ],
+      "note": "Dependent links and external script references can prevent deletion."
+    },
+    {
+      "op": "owner",
+      "required": [
+        "slot",
+        "player"
+      ]
+    },
+    {
+      "op": "subtype",
+      "required": [
+        "slot",
+        "subtype"
+      ],
+      "note": "Only safe native unit subtype transitions; some active/linked states are intentionally unsupported."
+    },
+    {
+      "op": "stat",
+      "required": [
+        "slot",
+        "name",
+        "value"
+      ],
+      "note": "Use exact stat labels returned by bb_inspect slot, such as Health, Age, Food, Water or Fertility. Native applicability and range checks apply."
+    },
+    {
+      "op": "stock",
+      "required": [
+        "slot",
+        "value"
+      ]
+    },
+    {
+      "op": "spring",
+      "required": [
+        "slot",
+        "value"
+      ],
+      "note": "Water level 0..3."
+    },
+    {
+      "op": "order",
+      "required": [
+        "slot"
+      ],
+      "optional": [
+        "target",
+        "attack",
+        "x",
+        "y",
+        "hold"
+      ],
+      "note": "Choose an object target (contextual native action; attack=true forces attack), OR integer destination x/y (hold=true assigns standing duty when supported)."
+    },
+    {
+      "op": "world",
+      "optional": [
+        "title",
+        "tick",
+        "technology",
+        "disease_chance",
+        "briefing_background"
+      ],
+      "note": "Technology 0..5. Spring/summer/autumn/winter begin at ticks 0/2880/5760/8640. Night starts at day phase 2240 out of 2880 ticks. Briefing background: 0..8 select images, \"none\" writes255; other saved bytes9..255 also load no image. This changes only the background, not briefing visibility or external text/videos. Legacy MIS before1.20 has no saved background field."
+    },
+    {
+      "op": "player",
+      "required": [
+        "player"
+      ],
+      "optional": [
+        "name",
+        "gold",
+        "human",
+        "color",
+        "restrictions",
+        "spells"
+      ],
+      "note": "Playable players 0..3. Player 4 is neutral. restrictions is the known 3-bit mask; spells is the shared spell-ring bitmask, not per-wizard inventory."
+    },
+    {
+      "op": "camera",
+      "required": [
+        "x",
+        "y"
+      ],
+      "note": "Initial in-game view center, in integer world tiles."
+    },
+    {
+      "op": "script_block",
+      "required": [
+        "chain",
+        "block"
+      ],
+      "optional": [
+        "current",
+        "commands",
+        "events"
+      ],
+      "note": "Replaces provided lists, preserves omitted lists. chain 0..4, block 0..31 (31 background). current sets the chain's current block. Read script catalog first; native block control flow is event-driven, not fall-through.",
+      "command": {
+        "type": "catalog ID or name",
+        "player": "defaults to chain",
+        "delay": 0,
+        "fields": [
+          {
+            "name": "exact bb_catalog command field name",
+            "value": "number or batch id for object-slot fields"
+          }
+        ]
+      },
+      "event": {
+        "type": "catalog ID or name",
+        "args": "ordered numeric args or batch ids for object-slot args; see eventFields",
+        "destination": "block 0..31, required",
+        "enabled": true
+      }
+    },
+    {
+      "op": "combat_target",
+      "required": [
+        "slot",
+        "target"
+      ],
+      "note": "Physical combat target for residents, creatures and legacy fireball launcher67. Use target0 to clear. Updates native attacker counters/destination, preserves logical attack-target links and existing fireball trajectories. Other classes are unsupported."
+    },
+    {
+      "op": "turret_aim",
+      "required": ["slot"],
+      "optional": ["x", "y", "clear"],
+      "note": "Tower turret81 outside its firing phase. Specify integer x/y for a fixed target tile, or clear=true. Clears the old physical target and its attacker counter, retaining reload, facing and firing frame. No movement route. Tile0,0 means no aim; native direction tables cover deltas -32..31 per axis."
+    },
+    {
+      "op": "turret_reload",
+      "required": ["slot", "value"],
+      "note": "Tower turret81 outside its firing phase. 1..255 saves the reload countdown. 0 completes an active reload and resets the firing frame without creating a rock. Retains any destination; aiming can start on the next game update."
+    },
+    {
+      "op": "firebomb_reload",
+      "required": [
+        "slot",
+        "value"
+      ],
+      "note": "Legacy fireball launcher67 only, idle outside its firing animation. 1..255 saves a reload countdown. 0 (Ready) completes an active reload now and creates a replacement fireball with native offsets; the previous projectile remains alive. Does not tick the world or start firing."
+    }
+  ],
+  "workflow": [
+    "Read catalog objects, terrain and units. Sketch regions and routes in tile coordinates.",
+    "bb_new, then bb_edit terrain/height before objects.",
+    "Create villages in clear areas, infrastructure, food/water; connect roads.",
+    "Scatter varied groves/resources, add creatures and objectives away from spawn.",
+    "Configure players, camera and explicit script objectives if requested.",
+    "Inspect objects/regions, review bb_preview, fix problems and call bb_validate.",
+    "Save to a new .MIS path with bb_save. Tell the user the path and what still needs playtesting."
+  ],
+  "limits": "256 operations, 2048 object creations per batch. An error cancels the entire batch. Scatter alone can skip candidates and reports this explicitly. No arbitrary Python, shell, raw bytes, offsets, game ticking or external API keys. Start with modest, readable compositions and refine from previews."
+}

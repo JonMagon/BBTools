@@ -1,0 +1,434 @@
+[
+  {
+    "class_id": 24,
+    "state": 0,
+    "label": "Legacy animation: frame 1/8, tick 1/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 1,
+    "label": "Legacy animation: frame 1/8, tick 2/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 2,
+    "label": "Legacy animation: frame 2/8, tick 1/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 3,
+    "label": "Legacy animation: frame 2/8, tick 2/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 4,
+    "label": "Legacy animation: frame 3/8, tick 1/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 5,
+    "label": "Legacy animation: frame 3/8, tick 2/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 6,
+    "label": "Legacy animation: frame 4/8, tick 1/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 7,
+    "label": "Legacy animation: frame 4/8, tick 2/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 8,
+    "label": "Legacy animation: frame 5/8, tick 1/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 9,
+    "label": "Legacy animation: frame 5/8, tick 2/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 10,
+    "label": "Legacy animation: frame 6/8, tick 1/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 11,
+    "label": "Legacy animation: frame 6/8, tick 2/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 12,
+    "label": "Legacy animation: frame 7/8, tick 1/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 13,
+    "label": "Legacy animation: frame 7/8, tick 2/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 14,
+    "label": "Legacy animation: frame 8/8, tick 1/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 24,
+    "state": 15,
+    "label": "Legacy animation: frame 8/8, tick 2/2",
+    "description": "Update cycles state modulo16; Draw selects state/2. Original sprite binding remains unresolved."
+  },
+  {
+    "class_id": 26,
+    "state": 0,
+    "label": "Probe animation: tick 1/4",
+    "description": "Animation and lifetime advance only while grounded. Four animation substeps advance the saved frame; this edit preserves the remaining lifetime."
+  },
+  {
+    "class_id": 26,
+    "state": 1,
+    "label": "Probe animation: tick 2/4",
+    "description": "Animation and lifetime advance only while grounded. Four animation substeps advance the saved frame; this edit preserves the remaining lifetime."
+  },
+  {
+    "class_id": 26,
+    "state": 2,
+    "label": "Probe animation: tick 3/4",
+    "description": "Animation and lifetime advance only while grounded. Four animation substeps advance the saved frame; this edit preserves the remaining lifetime."
+  },
+  {
+    "class_id": 26,
+    "state": 3,
+    "label": "Probe animation: tick 4/4",
+    "description": "Animation and lifetime advance only while grounded. Four animation substeps advance the saved frame; this edit preserves the remaining lifetime."
+  },
+  {
+    "class_id": 28,
+    "state": 0,
+    "label": "Legacy crate animation: Start (counter0)",
+    "description": "Moves saved frame toward0 or24; timer expiry toggles the target. Original crate artwork has only one image; this is not inventory state."
+  },
+  {
+    "class_id": 28,
+    "state": 1,
+    "label": "Legacy crate animation: End (counter24)",
+    "description": "Moves saved frame toward0 or24; timer expiry toggles the target. Original crate artwork has only one image; this is not inventory state."
+  },
+  {
+    "class_id": 37,
+    "state": 0,
+    "label": "Mine: owner only",
+    "description": "Only the owning player sees the mine. The editor deliberately shows all mines. This does not change arming or detonation."
+  },
+  {
+    "class_id": 37,
+    "state": 1,
+    "label": "Mine: visible to all players",
+    "description": "Any nonzero state makes the mine visible to other players. This does not change arming or detonation."
+  },
+  {
+    "class_id": 42,
+    "state": 0,
+    "label": "thunder cloud: forming",
+    "description": "After16 animation frames enters state1."
+  },
+  {
+    "class_id": 42,
+    "state": 1,
+    "label": "thunder cloud: active",
+    "description": "At frame5 creates fire and deals area damage; at frame10 enters state2."
+  },
+  {
+    "class_id": 42,
+    "state": 2,
+    "label": "thunder cloud: disappearing",
+    "description": "Counts frames down and deletes the cloud when frame reaches zero."
+  },
+  {
+    "class_id": 43,
+    "state": 0,
+    "label": "rain cloud: forming",
+    "description": "After16 animation frames enters state1."
+  },
+  {
+    "class_id": 43,
+    "state": 1,
+    "label": "rain cloud: active",
+    "description": "Raining/extinguishing requires activity17. After its rain-cycle timer expires enters state2."
+  },
+  {
+    "class_id": 43,
+    "state": 2,
+    "label": "rain cloud: disappearing",
+    "description": "Counts frames down and deletes the cloud when frame reaches zero."
+  },
+  {
+    "class_id": 51,
+    "state": 0,
+    "label": "Farm at rest",
+    "description": "No farm state-animation update runs."
+  },
+  {
+    "class_id": 51,
+    "state": 1,
+    "label": "Farm feeding animation",
+    "description": "Draws feed.mfb and returns to state0 when its timer reaches250."
+  },
+  {
+    "class_id": 51,
+    "state": 2,
+    "label": "Farm rooster animation",
+    "description": "Changes rooster frames at timer1/36 and returns to state0 at80."
+  },
+  {
+    "class_id": 51,
+    "state": 3,
+    "label": "Farm cowshed animation",
+    "description": "Draws cowshed.mfb, plays a cow sound at timer50 and returns to state0 after100."
+  },
+  {
+    "class_id": 51,
+    "state": 4,
+    "label": "Farm pig animation",
+    "description": "Draws pigsy.mfb, plays a pig sound at timer50 and returns to state0 after100."
+  },
+  {
+    "class_id": 72,
+    "state": 0,
+    "label": "Bolt trigger: armed",
+    "description": "Enemy villagers touching state0 start activity21 on the idle Home object. Nonzero state disables activation. A legacy class108 contact changes state0 to1. Setting the byte does not itself fire or reload a trap."
+  },
+  {
+    "class_id": 72,
+    "state": 1,
+    "label": "Bolt trigger: disabled",
+    "description": "Enemy villagers touching state0 start activity21 on the idle Home object. Nonzero state disables activation. A legacy class108 contact changes state0 to1. Setting the byte does not itself fire or reload a trap."
+  },
+  {
+    "class_id": 110,
+    "state": 0,
+    "label": "Cow: walk frame 1/7, tick 1/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 1,
+    "label": "Cow: walk frame 1/7, tick 2/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 2,
+    "label": "Cow: walk frame 2/7, tick 1/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 3,
+    "label": "Cow: walk frame 2/7, tick 2/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 4,
+    "label": "Cow: walk frame 3/7, tick 1/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 5,
+    "label": "Cow: walk frame 3/7, tick 2/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 6,
+    "label": "Cow: walk frame 4/7, tick 1/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 7,
+    "label": "Cow: walk frame 4/7, tick 2/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 8,
+    "label": "Cow: walk frame 5/7, tick 1/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 9,
+    "label": "Cow: walk frame 5/7, tick 2/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 10,
+    "label": "Cow: walk frame 6/7, tick 1/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 11,
+    "label": "Cow: walk frame 6/7, tick 2/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 12,
+    "label": "Cow: walk frame 7/7, tick 1/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 110,
+    "state": 13,
+    "label": "Cow: walk frame 7/7, tick 2/2",
+    "description": "Walking animation phase advances modulo14 while moving. Draw uses state/2 and heading; stopped cows keep the saved phase. This does not start movement."
+  },
+  {
+    "class_id": 111,
+    "state": 0,
+    "label": "Chicken: head up",
+    "description": "Selects the chicken pose within its heading. Daytime AI changes this randomly; egg availability is separate activity92."
+  },
+  {
+    "class_id": 111,
+    "state": 1,
+    "label": "Chicken: pecking",
+    "description": "Selects the chicken pose within its heading. Daytime AI changes this randomly; egg availability is separate activity92."
+  },
+  {
+    "class_id": 176,
+    "state": 0,
+    "label": "Scroll unlock: wizard fireball",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 1,
+    "label": "Scroll unlock: wizard lightning",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 2,
+    "label": "Scroll unlock: wizard see",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 3,
+    "label": "Scroll unlock: wizard teleport",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 4,
+    "label": "Scroll unlock: wizard summon zombie",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 5,
+    "label": "Scroll unlock: wizard fear",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 6,
+    "label": "Scroll unlock: wizard detect traps",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 16,
+    "label": "Scroll unlock: priest mass heal",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 17,
+    "label": "Scroll unlock: priest quench fire",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 18,
+    "label": "Scroll unlock: priest protect",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 19,
+    "label": "Scroll unlock: priest fast food",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 20,
+    "label": "Scroll unlock: priest cause plague",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 21,
+    "label": "Scroll unlock: priest cure plague",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 176,
+    "state": 22,
+    "label": "Scroll unlock: priest bless",
+    "description": "Collection enables this spell slot for the local player and deletes the scroll. Changing the state alone does not grant or cast the spell."
+  },
+  {
+    "class_id": 194,
+    "state": 36,
+    "label": "Detected spike trap",
+    "description": "Detect traps stores the trap class here. Class36 selects d_spike.mfb; this changes only the detection marker."
+  },
+  {
+    "class_id": 194,
+    "state": 37,
+    "label": "Detected land mine",
+    "description": "Detect traps stores the trap class here. Mines and flame traps share d_flame.mfb; this does not change the underlying mine."
+  },
+  {
+    "class_id": 194,
+    "state": 93,
+    "label": "Detected flame trap",
+    "description": "Detect traps stores the trap class here. Mines and flame traps share d_flame.mfb; this does not change the underlying trap."
+  },
+  {
+    "class_id": 197,
+    "state": 0,
+    "label": "Ordinary shadow",
+    "description": "Selects shadow.mfb. Preserves links to the object casting the shadow."
+  },
+  {
+    "class_id": 197,
+    "state": 1,
+    "label": "Rock shadow",
+    "description": "Selects rockshad.mfb. Preserves links to the object casting the shadow."
+  }
+]

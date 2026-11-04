@@ -1,0 +1,9 @@
+/build*/
+*.user
+
+__pycache__/
+/tests/
+/notes/
+/ROADMAP.md
+/tools/audit_object_properties.py
+/cmake-build-*/

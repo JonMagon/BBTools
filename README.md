@@ -1,6 +1,15 @@
 # BBTools
 Collection of tools for Beasts and Bumpkins
 
+# [BBMissionEditor](BBMissionEditor/README.md)
+
+- Standalone C++20 / Qt 6 mission and savegame editor.
+- Edit terrain, roads, objects, residents, player settings and orders.
+- Integrated visual script editor with commands, conditions and draggable connections.
+- Shared Undo/Redo, mission validation and native file saving.
+- Optional local MCP server for inspecting and editing maps with an LLM.
+- Linux and Windows builds; original game files are read from your own game folder.
+
 # BBScriptEditor
 
 - Visual graph editor for mission and savegame scripts.

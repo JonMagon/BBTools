@@ -1,0 +1,23 @@
+<RCC>
+  <qresource prefix="/mcp">
+    <file alias="operations.json">mcp/operations.json</file>
+  </qresource>
+    <qresource prefix="/icons">
+        <file alias="bbmissioneditor.png">resources/icons/bbmissioneditor.png</file>
+    </qresource>
+    <qresource prefix="/catalog">
+        <file alias="classes.json">resources/class_labels.json</file>
+        <file alias="catalog.json">resources/catalog.json</file>
+        <file alias="activities.json">resources/activity_catalog.json</file>
+        <file alias="states.json">resources/state_catalog.json</file>
+    </qresource>
+    <qresource prefix="/data">
+        <file alias="action_catalog.json">scripts/resources/action_catalog.json</file>
+        <file alias="activity_catalog.json">scripts/resources/activity_catalog.json</file>
+        <file alias="catalog.json">scripts/resources/catalog.json</file>
+        <file alias="class_ids.json">scripts/resources/class_ids.json</file>
+        <file alias="class_labels.json">scripts/resources/class_labels.json</file>
+        <file alias="hover_names.json">scripts/resources/hover_names.json</file>
+        <file alias="state_catalog.json">scripts/resources/state_catalog.json</file>
+    </qresource>
+</RCC>
